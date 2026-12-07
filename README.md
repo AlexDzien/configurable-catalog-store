@@ -4,6 +4,10 @@ Case study of a multilingual flooring and furniture-front catalogue with paralle
 
 **Zakres publiczny:** Studium przypadku sklepu testowego.
 
+## Schemat działania
+
+![Katalog prowadzi do konfiguratora i koszyka. API przelicza wartości i zapisuje zgłoszenie. Pozycje z potwierdzoną ceną i transportem trafiają do testowego zamówienia, a pozostałe do wyceny.](docs/images/catalog-order-and-quote.png)
+
 ## Problem
 
 Sklep dla dystrybutora materiałów obsługuje podłogi, chemię oraz fronty na wymiar. Różne zasady cen i dostępności wymagają rozróżnienia produktu do zamówienia od pozycji do indywidualnej wyceny.
